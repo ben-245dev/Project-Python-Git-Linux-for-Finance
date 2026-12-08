@@ -1,4 +1,4 @@
-📈 Professional Quant Analysis Platform
+Quant Analysis Platform
 
 This platform is a comprehensive quantitative finance application designed to support portfolio managers with real-time market data, backtesting, portfolio optimization, and automated reporting.
 
